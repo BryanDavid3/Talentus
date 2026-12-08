@@ -1,0 +1,25 @@
+{
+  "name": "talentus",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Talentus 1.1.0 - marketplace com candidaturas, Modo Squad, chat por convite, Cofre, contratos e catálogo de áreas",
+  "author": "Bryan David Vieira Batista",
+  "license": "UNLICENSED",
+  "scripts": {
+    "setup": "node scripts/baixar-libs.js",
+    "build": "node scripts/build.js",
+    "start": "node scripts/run.js servidor",
+    "test:db": "node scripts/run.js testar-conexao",
+    "seed": "node scripts/run.js seed",
+    "test": "node scripts/run.js auto-teste",
+    "test:api": "node scripts/teste-api.js",
+    "admin:create": "node scripts/run.js admin-criar",
+    "css": "tailwindcss -c tools/tailwind.config.js -i tools/entrada.css -o public/app.css --minify"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html{-webkit-text-size-adjust:100%}
+.sem-barra::-webkit-scrollbar{display:none}.sem-barra{scrollbar-width:none}
+.text-balance{text-wrap:balance}
+svg.ic{width:1em;height:1em;display:inline-block;vertical-align:middle;flex-shrink:0;fill:currentColor}
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=date]{color-scheme:light}.dark input[type=date]{color-scheme:dark}
+@keyframes entrar{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.entrar{animation:entrar 240ms cubic-bezier(.2,0,0,1)}

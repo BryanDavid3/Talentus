@@ -1,0 +1,9 @@
+/* Ícones SVG originais do Talentus: traço sóbrio, geometria baseada no símbolo T da marca. */
+Object.assign(window.ICONES, {
+  talentus_mark: '<path d="M3.5 5.5h17M12 5.5v13M7.3 10.4h9.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.1 5.5 6.7 8.2M15.9 5.5l1.4 2.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>',
+  talentus_squad: '<circle cx="12" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="5.5" cy="17.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18.5" cy="17.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10.5 8.5-3.3 6M13.5 8.5l3.3 6M8.5 17.5h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  talentus_vault: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v6M9 12h6M6.5 7.5h1M16.5 16.5h1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>',
+  talentus_message: '<path d="M4 5.5h16v11H9l-5 3v-14Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  talentus_demand: '<rect x="3.5" y="6.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 6.5V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 11.5h17M10 11.5v2h4v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  talentus_area: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>'
+});
